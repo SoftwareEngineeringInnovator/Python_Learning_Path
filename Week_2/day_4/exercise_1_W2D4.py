@@ -6,6 +6,8 @@
 # Create functions to read and analyze the Excel data.
 
 # 1. Import load_workbook from openpyxl.
+from openpyxl import load_workbook
+
 # 2. Load "store_inventory.xlsx" and select
 # the "Store Inventory" worksheet.
 # 3. Create a function named get_inventory that:
