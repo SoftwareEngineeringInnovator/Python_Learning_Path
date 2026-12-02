@@ -12,6 +12,7 @@ from openpyxl import load_workbook
 wb = load_workbook("spreadsheets/my_first_excel.xlsx")
 
 # 3. Print all worksheet names using .sheetnames.
+print(wb.sheetnames)
 
 # 4. Select the active worksheet and store it in ws.
 
