@@ -25,6 +25,8 @@ print("The value in cell A2 is:", ws["A2"].value)
 print("The value in cell B2 is:", ws["B2"].value)
 
 # 7. Print the total number of rows and columns.
+print("The total number of rows is:", ws.max_row)
+print("The total number of column is:", ws.max_column)
 
 # 8. Use ws.values to loop through and print every row.
 
