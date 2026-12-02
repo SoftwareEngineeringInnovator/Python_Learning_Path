@@ -21,6 +21,8 @@ ws = wb.active
 print("The worksheet title is:", ws.title)
 
 # 6. Print the values stored in cells A2 and B2.
+print("The value in cell A2 is:", ws["A2"].value)
+print("The value in cell B2 is:", ws["B2"].value)
 
 # 7. Print the total number of rows and columns.
 
