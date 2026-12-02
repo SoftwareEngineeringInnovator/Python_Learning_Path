@@ -1,18 +1,28 @@
-# ITP Week 2 Day 2 (In-Class) Practice 1
-# 
-# You will continue to work on the inventory spreadsheet that you created from yesterday's exercise
-# import the appropriate method from the correct module
+# ITP Week 2 Day 4 (In-Class) Practice 2
+# Loading and Reading Excel Workbooks
 
-# Import the workbook that you created in yesterday's exercise from
-# "./spreadsheets/inventory.xlsx"
+# SCENARIO:
+# Yesterday, you created "my_first_excel.xlsx".
+# Today, we will open that same file and read its data.
 
-# verify what sheet names are available
+# 1. Import load_workbook from openpyxl.
+from openpyxl import load_workbook
 
-# access and store the appropriate worksheet to the variable 'ws'
+# 2. Load "my_first_excel.xlsx" and store it in wb.
 
-# Print out the cell values for each row
 
-# Create a new column within that worksheet called order_amount
+# 3. Print all worksheet names using .sheetnames.
 
-# save the latest changes
-# wb.save("./spreadsheets/inventory.xlsx")
+# 4. Select the active worksheet and store it in ws.
+
+# 5. Print the worksheet's title.
+
+# 6. Print the values stored in cells A2 and B2.
+
+# 7. Print the total number of rows and columns.
+
+# 8. Use ws.values to loop through and print every row.
+
+# 9. Use iter_rows() to print the data without the header.
+
+# 10. Count how many records exist, excluding the header.
