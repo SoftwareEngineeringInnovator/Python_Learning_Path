@@ -29,7 +29,9 @@ print("The total number of rows is:", ws.max_row)
 print("The total number of column is:", ws.max_column)
 
 # 8. Use ws.values to loop through and print every row.
-
+for row in ws.values:
+    print(row)
+    
 # 9. Use iter_rows() to print the data without the header.
 
 # 10. Count how many records exist, excluding the header.
