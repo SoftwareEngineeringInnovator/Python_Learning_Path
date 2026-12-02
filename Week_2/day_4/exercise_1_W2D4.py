@@ -8,8 +8,10 @@
 # 1. Import load_workbook from openpyxl.
 from openpyxl import load_workbook
 
-# 2. Load "store_inventory.xlsx" and select
-# the "Store Inventory" worksheet.
+# 2. Load "store_inventory.xlsx"
+wb = load_workbook("spreadsheets/store_inventory.xlsx")
+
+# then select "Store Inventory" worksheet.
 # 3. Create a function named get_inventory that:
 # a. Accepts a worksheet as a parameter.
 # b. Loops through the rows, skipping the header.
