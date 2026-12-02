@@ -37,5 +37,8 @@ for row in ws.values:
 print("\nWorksheet data WITHOUT headers:")
 for row in ws.iter_rows(min_row=2, values_only=True):
     print(row)
-    
+
 # 10. Count how many records exist, excluding the header.
+total_records = ws.max_row - 1
+
+print("\nTotal records excluding the header:", total_records)
