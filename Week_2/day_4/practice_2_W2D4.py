@@ -12,12 +12,13 @@ from openpyxl import load_workbook
 wb = load_workbook("spreadsheets/my_first_excel.xlsx")
 
 # 3. Print all worksheet names using .sheetnames.
-print(wb.sheetnames)
+print("The worksheet name is:", wb.sheetnames)
 
 # 4. Select the active worksheet and store it in ws.
 ws = wb.active
 
 # 5. Print the worksheet's title.
+print("The worksheet title is:", ws.title)
 
 # 6. Print the values stored in cells A2 and B2.
 
