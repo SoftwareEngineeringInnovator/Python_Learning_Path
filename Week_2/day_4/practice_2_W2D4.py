@@ -9,7 +9,7 @@
 from openpyxl import load_workbook
 
 # 2. Load "my_first_excel.xlsx" and store it in wb.
-
+wb = load_workbook("spreadsheets/my_first_excel.xlsx")
 
 # 3. Print all worksheet names using .sheetnames.
 
