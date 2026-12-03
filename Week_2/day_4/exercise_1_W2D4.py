@@ -38,7 +38,10 @@ inventory = get_inventory(ws)
 print("Store Inventory:", inventory)
 
 # 5. Create a function named check_stock that:
+
 # a. Accepts the inventory dictionary as a parameter.
+def check_stock(inventory):
+
 # b. Loops through the dictionary using .items().
 # c. Prints "Low Stock" if quantity is below 20.
 # d. Otherwise, prints "In Stock".
