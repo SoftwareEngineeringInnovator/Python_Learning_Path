@@ -44,7 +44,10 @@ def check_stock(inventory):
 
     # b. Loops through the dictionary using .items().
     for product, quantity in inventory.items():
-# c. Prints "Low Stock" if quantity is below 20.
+
+        # c. Prints "Low Stock" if quantity is below 20.
+        if quantity < 20:
+            print(product, "- Low Stock")
 # d. Otherwise, prints "In Stock".
 # 6. Call check_stock() using your inventory dictionary.
 # 7. Create a function named total_stock that:
