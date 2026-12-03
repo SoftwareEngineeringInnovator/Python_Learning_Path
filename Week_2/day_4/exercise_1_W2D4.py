@@ -8,12 +8,14 @@
 # 1. Import load_workbook from openpyxl.
 from openpyxl import load_workbook
 
+# Bonus: Import the math module
+import math
+
 # 2. Load "store_inventory.xlsx"
 wb = load_workbook("spreadsheets/store_inventory.xlsx")
-ws = wb["Store Inventory"]
 
 # a. Then select "Store Inventory" worksheet.
-wb = load_workbook("spreadsheets/store_inventory.xlsx")
+ws = wb["Store Inventory"]
 
 # 3. Create a function named get_inventory that:
 def get_inventory(ws):
@@ -81,3 +83,12 @@ print("Total number of items in stock:", total_items)
 # Create a function that accepts the total stock
 # and returns the number rounded up to the nearest 10.
 # Hint: Use math.ceil().
+
+def round_stock(total_stock):
+    rounded_total = math.ceil(total_stock / 10) * 10
+    return rounded_total
+
+# Call the bonus function and display the rounded stock.
+rounded_stock = round_stock(total_items)
+
+print("Total stock rounded up to the nearest 10:", rounded_stock)
