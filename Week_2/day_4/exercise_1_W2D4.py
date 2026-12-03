@@ -61,7 +61,12 @@ check_stock(inventory)
 # a. Accepts the inventory dictionary as a parameter.
 def total_stock(inventory):
 
-# b. Uses a loop to add all product quantities.
+    # b. Uses a loop to add all product quantities.
+    total = 0
+
+    for product, quantity in inventory.items():
+        total = total + quantity
+
 # c. Returns the total quantity.
 # 8. Call total_stock(), store the returned value,
 # and print the total number of items in stock.
