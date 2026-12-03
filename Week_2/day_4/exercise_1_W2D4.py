@@ -18,8 +18,10 @@ wb = load_workbook("spreadsheets/store_inventory.xlsx")
 def get_inventory(ws):
 # a. Accepts a worksheet as a parameter.
     inventory = {}
-    
-# b. Loops through the rows, skipping the header.
+
+    # b. Loops through the rows, skipping the header.
+    for row in ws.iter_rows(min_row=2, values_only=True):
+
 # c. Creates a dictionary where each product name
 #    is the key and its quantity is the value.
 # d. Returns the dictionary.
