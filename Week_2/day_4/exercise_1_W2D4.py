@@ -10,6 +10,7 @@ from openpyxl import load_workbook
 
 # 2. Load "store_inventory.xlsx"
 wb = load_workbook("spreadsheets/store_inventory.xlsx")
+ws = wb["Store Inventory"]
 
 # a. Then select "Store Inventory" worksheet.
 wb = load_workbook("spreadsheets/store_inventory.xlsx")
@@ -31,8 +32,11 @@ def get_inventory(ws):
     # d. Returns the dictionary.
     return inventory
     
-# 4. Call get_inventory() and store the returned
-# dictionary in a variable named inventory.
+# 4. Call get_inventory() and store the returned dictionary in a variable named inventory.
+inventory = get_inventory(ws)
+
+print("Store Inventory:", inventory)
+
 # 5. Create a function named check_stock that:
 # a. Accepts the inventory dictionary as a parameter.
 # b. Loops through the dictionary using .items().
