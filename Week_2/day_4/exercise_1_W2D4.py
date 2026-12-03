@@ -42,7 +42,8 @@ print("Store Inventory:", inventory)
 # a. Accepts the inventory dictionary as a parameter.
 def check_stock(inventory):
 
-# b. Loops through the dictionary using .items().
+    # b. Loops through the dictionary using .items().
+    for product, quantity in inventory.items():
 # c. Prints "Low Stock" if quantity is below 20.
 # d. Otherwise, prints "In Stock".
 # 6. Call check_stock() using your inventory dictionary.
