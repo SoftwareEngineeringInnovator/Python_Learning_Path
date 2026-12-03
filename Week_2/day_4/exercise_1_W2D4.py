@@ -22,8 +22,10 @@ def get_inventory(ws):
     # b. Loops through the rows, skipping the header.
     for row in ws.iter_rows(min_row=2, values_only=True):
 
-# c. Creates a dictionary where each product name
-#    is the key and its quantity is the value.
+        # c. Creates a dictionary where each product name is the key and its quantity is the value.
+        product_name = row[0]
+        quantity = row[2]
+
 # d. Returns the dictionary.
     
 # 4. Call get_inventory() and store the returned
