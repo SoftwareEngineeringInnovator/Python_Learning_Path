@@ -71,6 +71,8 @@ def total_stock(inventory):
     return total
 
 # 8. Call total_stock(), store the returned value,
+total_items = total_stock(inventory)
+
 # and print the total number of items in stock.
 # BONUS:
 # Import the math module.
