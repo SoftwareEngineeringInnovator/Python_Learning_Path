@@ -52,7 +52,10 @@ def check_stock(inventory):
         # d. Otherwise, prints "In Stock".
         else:
             print(product, "- In stock")
+
 # 6. Call check_stock() using your inventory dictionary.
+check_stock(inventory)
+
 # 7. Create a function named total_stock that:
 # a. Accepts the inventory dictionary as a parameter.
 # b. Uses a loop to add all product quantities.
