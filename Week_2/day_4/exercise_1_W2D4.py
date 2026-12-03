@@ -67,7 +67,9 @@ def total_stock(inventory):
     for product, quantity in inventory.items():
         total = total + quantity
 
-# c. Returns the total quantity.
+    # c. Returns the total quantity.
+    return total
+
 # 8. Call total_stock(), store the returned value,
 # and print the total number of items in stock.
 # BONUS:
