@@ -26,7 +26,10 @@ def get_inventory(ws):
         product_name = row[0]
         quantity = row[2]
 
-# d. Returns the dictionary.
+        inventory[product_name] = quantity
+
+    # d. Returns the dictionary.
+    return inventory
     
 # 4. Call get_inventory() and store the returned
 # dictionary in a variable named inventory.
