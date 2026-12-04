@@ -46,10 +46,10 @@ def get_prices(worksheet):
         values_only = True
     ):
         name = row[0]
-        price = row[0]
+        price = row[1]
 
         prices[name] = price
-    return price
+    return prices
 
 product_prices = get_prices(ws)
 print(product_prices)
