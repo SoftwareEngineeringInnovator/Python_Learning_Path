@@ -26,13 +26,13 @@ Each week is organized into daily folders containing exercises, practices, and l
 
 ## 🛠️ Tools and Technologies
 
-- **Python 3** — Programming language
-- **Visual Studio Code** — Code editor
-- **Git Bash** — Command-line environment
-- **Git and GitHub** — Version control and project management
-- **Python Virtual Environments (`venv`)** — Isolated Python environments
-- **openpyxl** — Reading, creating, and modifying Excel workbooks
-- **Python Standard Library** — Modules such as `math` and `random`
+- **Python 3** - Programming language
+- **Visual Studio Code** - Code editor
+- **Git Bash** - Command-line environment
+- **Git and GitHub** - Version control and project management
+- **Python Virtual Environments (`venv`)** - Isolated Python environments
+- **openpyxl** - Reading, creating, and modifying Excel workbooks
+- **Python Standard Library** - Modules such as `math` and `random`
 
 ## 📂 Repository Organization
 
@@ -94,7 +94,7 @@ The repository contains daily practice files, exercises, notes, and additional e
 - Developing problem-solving and debugging skills
 - Organizing Python source files
 
-### Week 2 — Functions, Dictionaries, Modules, and Excel Automation
+### Week 2 - Functions, Dictionaries, Modules, and Excel Automation
 
 Week 2 builds on Python fundamentals and introduces working with reusable functions, dictionaries, external modules, and spreadsheet automation.
 
@@ -122,7 +122,7 @@ Week 2 builds on Python fundamentals and introduces working with reusable functi
 | `Week_2/day_4/read_inventory.py` | Reads inventory data and builds a product-price dictionary |
 | `Week_2/supplemental/git_practice.py` | Provides Git and GitHub practice |
 
-### Weeks 3–5 — Continuing Development
+### Weeks 3-5 - Continuing Development
 
 Additional coursework will be documented as exercises are completed, tested, reviewed, and approved for publication.
 
