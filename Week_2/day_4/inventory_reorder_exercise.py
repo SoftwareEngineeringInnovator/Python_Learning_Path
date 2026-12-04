@@ -1,4 +1,4 @@
-# ITP Week 2 Day 2 Exercise
+# ITP Week 2 Day 4 Exercise
 
 # Import the workbook that you updated in today's practice from
 # Import load_workbook from openpyxl
@@ -48,4 +48,3 @@ for row in range(2, ws.max_row + 1):
 
 # Save the updated inventory workbook
 wb.save("./spreadsheets/Friendly_Store_Reorder.xlsx")
-
